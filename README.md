@@ -1,4 +1,4 @@
-# Sistema de Concessão de Badges por Missão - ClassHero
+# Sistema de Concessão de Badges por Missão
 
 > Implementação de um sistema de gamificação acadêmica usando **TDD** (Test-Driven Development) em C# / .NET 9
 
